@@ -1,0 +1,6 @@
+{
+  "name": "MoveLoop",
+  "description": "MoveLoop – The Student Circular Economy Marketplace for DBS Global University in Selaqui, Dehradun. Move Smart. Spend Less. Waste Less.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
